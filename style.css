@@ -80,14 +80,14 @@ select {
 .frameworks-list {
     /* Стили для маркированного списка во второй секции */
   list-style-image: url("./assets/images/Vector.svg");
-  padding-left: 20px;
+  padding:0 20px;
   font-weight: 400;
   font-size: 16px;
 }
 
 .books-list {
     /* Стили для нумерованного списка во второй секции */
-  padding-left: 20px;
+  padding: 0 20px;
   font-weight: 400;
   font-size: 16px;
 }
@@ -132,20 +132,21 @@ table {
     /* Стили для таблицы */
   border: 1px solid #95A1BB;
   border-collapse: collapse;
-
+  padding: 12px 15px;
+  font-size: 14px;
 }
 
 th, td {
     /* Стили для ячеек таблицы */
   font-weight: 400;
   font-size: 14px;
-  padding: 10px 0 12px 15px;
+  padding: 12px 15px;
 }
 
 footer {
     /* Стили для футера */
   background: rgba(163, 167, 255, 0.3);
-  padding: 26px 0 27px 1px;
+  padding: 26px 0;
 }
 
 .footer-link {
